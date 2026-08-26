@@ -1,0 +1,25 @@
+# Human-editable override file — always wins over algorithmic resolution (plan §2.4).
+# Re-running `resolve` + `build` after editing this file is cheap (no LLM calls,
+# no re-parsing) and is expected to be the main iteration loop.
+
+organizations:
+  - canonical: "Solaris"
+    domains: ["solaris-energy.com"]
+    aliases: ["Solaris Energy", "Solaris Energy Infrastructure", "Solaris Power Infrastructure"]
+    is_internal: true
+
+people: []
+# - canonical: "Michael Sanchez"
+#   emails: ["msanchez@acmectrl.com", "mike.sanchez@acmectrl.com"]
+#   aliases: ["Mike Sanchez", "Mike S", "M. Sanchez", "Sanchez, Michael"]
+#   org: "Acme Controls Systems"
+
+projects: []
+# - canonical: "Odessa Microgrid"
+#   codes: ["SOL-1042"]
+#   aliases: ["Odessa MG", "Odessa Phase 2", "Permian Odessa"]
+
+merge_overrides:
+  never_merge: []
+  # never_merge:
+  #   - ["John Smith @ Permian", "John Smith @ Baker"]

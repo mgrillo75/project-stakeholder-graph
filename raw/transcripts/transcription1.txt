@@ -1,0 +1,35 @@
+00:00
+what i need where i'll need your help uh especially if if these sites needs to do any kind of sort
+00:07
+of uh like synchronization uh i would assume they they need to communicate and our system needs to
+00:16
+look at all those uh units to like um basically understand each other or see each other what
+00:24
+they're doing and whatnot when you do those when you say those units you're referring to the tscs
+00:29
+yes sir okay yes i mean we like these these four controllers needs to somehow like either need to
+00:37
+look at the same meters but we need to have some sort of project that that ties these four
+00:42
+controllers don't you all think we can work through that with you i don't know that that's going to
+00:47
+be the case everything feeds up to independent 35 kb switch gear and the beds are not tied together
+oing to
+00:47
+be the case everything feeds up to independent 35 kb switch gear and the beds are not tied together
+00:54
+in any way okay and there's not a physical tie anywhere okay Got it.
+01:00
+Okay, that's good news. Let me just hop in here. So, Austin, we gave them very limited information.
+01:07
+We gave them a layout. We gave them a single line. So, they're learning this probably for the first
+01:11
+time. So, I just want to make it aware that they're not – so, I appreciate you jumping in and
+01:17
+helping them, just trying to make everyone aware. Yeah,
+01:22
+thank you. Thank you all. Can I ask a question about that on the –
+
+Was this transcript accurate?
+
+

@@ -1,0 +1,27 @@
+# Free/consumer email domains (plan §2.2). Addresses on these domains produce a
+# Person with NO org edge, flagged to the review queue as `no_org_person` instead
+# of being (wrongly) treated as an organization.
+
+free_domains:
+  - gmail.com
+  - googlemail.com
+  - outlook.com
+  - hotmail.com
+  - hotmail.co.uk
+  - live.com
+  - msn.com
+  - yahoo.com
+  - yahoo.co.uk
+  - icloud.com
+  - me.com
+  - mac.com
+  - aol.com
+  - protonmail.com
+  - proton.me
+  - gmx.com
+  - gmx.de
+  - zoho.com
+  - mail.com
+  - yandex.com
+  - qq.com
+  - 163.com

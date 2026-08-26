@@ -1,0 +1,50 @@
+# Fixed, small vocabularies for edge labels.
+# `role` and `function` values in assertions/edges are coerced to one of these
+# keys (or "unknown") — never left as free text. See fable-implementation-plan.md §1.4-1.5.
+
+org_roles:
+  client: "Direct contracting counterparty that pays Solaris"
+  end_user: "Long-term owner/operator of the asset"
+  principal: "Ultimate contracting authority / project owner above the client"
+  prime_contractor: "EPC / main contractor"
+  integrator: "SCADA / controls systems integrator"
+  subcontractor: "Works under another party on this project"
+  oem_vendor: "Equipment supplier"
+  consultant: "Engineer of record, owner's engineer, specialist consultant"
+  commissioning: "Commissioning contractor"
+  operations: "O&M party"
+  internal: "Solaris itself"
+  unknown: "Role could not be determined from evidence"
+
+# Colors used by the Graphviz/Mermaid/HTML renderers (see plan §4.2).
+org_role_colors:
+  client: "#3B6FD4"          # blue
+  end_user: "#2E9E9E"        # teal
+  principal: "#1F3A6E"       # navy
+  prime_contractor: "#7B4FA3" # purple
+  integrator: "#E08A2B"      # orange
+  subcontractor: "#C9A227"   # amber
+  oem_vendor: "#4CA14C"      # green
+  consultant: "#6E8AA8"      # grey-blue
+  commissioning: "#D97CA8"   # pink
+  operations: "#8A5A3B"      # brown
+  internal: "#222222"        # dark outline/bold, handled specially by renderer
+  unknown: "#BBBBBB"         # light grey, dashed border
+
+person_functions:
+  project_manager: "Owns project delivery/schedule for their org"
+  lead_engineer: "Senior engineering authority on the project"
+  controls_engineer: "SCADA/controls specific engineering role"
+  electrical_engineer: "Electrical engineering role"
+  commissioning_lead: "Leads commissioning activities"
+  site_contact: "On-site point of contact"
+  procurement: "Purchasing/contracts/PO role"
+  executive_sponsor: "Senior sponsor, not day-to-day"
+  participant: "Default — appears on project correspondence with no identifiable function"
+  unknown: "Function could not be determined from evidence"
+
+org_relationship_natures:
+  prime_contract: "Direct prime contract between the two orgs"
+  subcontract: "Subcontract relationship"
+  supply: "Equipment/material supply relationship"
+  consulting: "Consulting/advisory relationship"

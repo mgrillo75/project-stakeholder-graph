@@ -1,0 +1,21 @@
+# Seed list of known projects — the single highest-ROI file to fill in (plan §2.2 step 1).
+# Match on subject/body is normalized (lowercase, whitespace-collapsed) against
+# `canonical`, every entry in `aliases`, and every entry in `codes`.
+#
+# Project-code regexes (plan §2.2 step 2) live in project_code_patterns below and
+# apply globally in addition to any per-project `codes`.
+#
+# Add one entry per active project you already know about. Example:
+#
+# projects:
+#   - canonical: "Odessa Microgrid"
+#     codes: ["SOL-1042"]
+#     aliases: ["Odessa MG", "Odessa Phase 2", "Permian Odessa"]
+#     site: "Odessa, TX"
+#     status: "active"
+
+projects: []
+
+project_code_patterns:
+  - 'SOL-\d{4}'
+  - '[A-Z]{2,4}-\d{3,5}'
